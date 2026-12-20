@@ -4,7 +4,10 @@ I help developers succeed with AI and data apps through support, technical conte
 
 I currently work in Developer Support at [OpenAI](https://openai.com/), where I help developers use AI products successfully and bring developer feedback closer to the product experience. Previously, I worked on developer experience at [neptune.ai](https://neptune.ai/), creating docs, examples, code recipes, and demos for ML teams.
 
-I’m also the author of **Building Data Apps with Streamlit**, a recognized [Streamlit Creator](https://streamlit.io/creators), and a Streamlit Community Moderator.
+I’m also the author of **[Building Data Apps with Streamlit](https://orangeava.in/products/building-data-apps-with-streamlit)**, a recognized [Streamlit Creator](https://streamlit.io/creators), and a Streamlit Community Moderator.
+
+<a href="https://www.snowflake.com/en/community-awards/"><img width="750" height="250" alt="image" src="https://github.com/user-attachments/assets/46d98e64-1dfc-4274-b8e9-b4df3b3a68c6" /></a>
+
 
 ---
 
