@@ -1,64 +1,47 @@
-# Hey, I’m Siddhant
+# Hey, I’m Siddhant 👋
 
-I help developers succeed with AI and data apps through support, technical content, open-source examples, and community.
+I’m an AI Support Engineer at [OpenAI](https://openai.com/). I investigate production issues, ship fixes and build tools for support engineers. I also design prompts and evaluations for an internal AI support agent.
 
-I currently work in Developer Support at [OpenAI](https://openai.com/), where I help developers use AI products successfully and bring developer feedback closer to the product experience. Previously, I worked on developer experience at [neptune.ai](https://neptune.ai/), creating docs, examples, code recipes, and demos for ML teams.
+At [neptune.ai](https://github.com/neptune-ai), I helped ML teams migrate experiments, integrate tracking into their training code and troubleshoot failed runs.
 
-I’m also the author of **[Building Data Apps with Streamlit](https://orangeava.in/products/building-data-apps-with-streamlit)**, a recognized [Streamlit Creator](https://streamlit.io/creators), and a Streamlit Community Moderator.
+## Open source
 
-<a href="https://www.snowflake.com/en/community-awards/"><img width="750" height="250" alt="image" src="https://github.com/user-attachments/assets/46d98e64-1dfc-4274-b8e9-b4df3b3a68c6" /></a>
+I maintain two Python packages with **227,000+ combined PyPI downloads**.
 
+**[Streamlit Supabase Connection](https://github.com/SiddhantSadangi/st_supabase_connection)** [![PyPI downloads for st_supabase_connection](https://static.pepy.tech/personalized-badge/st-supabase-connection?period=total&units=international_system&left_text=Downloads&left_color=Gray)](https://pepy.tech/projects/st-supabase-connection) [![GitHub stars for st_supabase_connection](https://img.shields.io/github/stars/SiddhantSadangi/st_supabase_connection?style=flat)](https://github.com/SiddhantSadangi/st_supabase_connection/stargazers)
 
----
+Query a database, manage files and sign users in from a Streamlit app. [Streamlit’s official Supabase tutorial](https://docs.streamlit.io/develop/tutorials/databases/supabase) uses this connector. [Try the demo](https://st-supabase-connection.streamlit.app/).
 
-### My Book
+**[Streamlit Login Form](https://github.com/SiddhantSadangi/st_login_form)** [![PyPI downloads for st_login_form](https://static.pepy.tech/personalized-badge/st-login-form?period=total&units=international_system&left_text=Downloads&left_color=Gray)](https://pepy.tech/projects/st-login-form) [![GitHub stars for st_login_form](https://img.shields.io/github/stars/SiddhantSadangi/st_login_form?style=flat)](https://github.com/SiddhantSadangi/st_login_form/stargazers)
 
-<a href="https://www.amazon.com/Building-Data-Apps-Streamlit-Dashboards/dp/9349887843"><img width="309" height="400" alt="image" src="https://github.com/user-attachments/assets/dbd9b0c2-07f7-4e74-8750-f96ca266aa32" /></a>
+Add a Supabase login form to a Streamlit app with one line of Python. Choose whether to allow new sign-ups or guest access.
 
-I wrote this book for Python developers and data practitioners who want to turn scripts, notebooks, and models into useful Streamlit apps people can actually use.
+## Selected engineering work
 
-- Publisher: [Orange Education](https://orangeava.com/products/building-data-apps-with-streamlit)
-- Companion code: [GitHub repository](https://github.com/ava-orange-education/Building-Data-Apps-with-Streamlit)
+- **[Neptune and scikit-learn](https://github.com/neptune-ai/neptune-sklearn/pull/30)** · Plotting feature importance could change a fitted model’s coefficients. I fixed the bug and added a regression test. [The developer who reported it confirmed the fix](https://github.com/neptune-ai/neptune-sklearn/issues/29#issuecomment-2210946918).
+- **[Weights & Biases to Neptune](https://github.com/neptune-ai/examples/pull/335)** · I built a Python tool to migrate experiment runs in parallel and log failed transfers.
+- **[Neptune and PyTorch](https://github.com/neptune-ai/neptune-pytorch/pull/14)** · I added support for tracking activations, gradients and parameters on selected layers.
+- **[Streamlit](https://github.com/streamlit/streamlit/pull/13150)** · I added `icon_position` to five components so developers can place icons on either side of a label. [Released in Streamlit 1.53.0](https://docs.streamlit.io/develop/quick-reference/release-notes/2026#version-1530).
+- **[Supabase caching](https://github.com/SiddhantSadangi/st_supabase_connection/pull/12)** · A [bug report](https://github.com/SiddhantSadangi/st_supabase_connection/issues/11) showed that cached queries still hit the network. I moved caching from the query builder to the API response.
 
----
+## AI experiments
 
-### 🛠️ My Open Source Projects
-A few things I’ve built for developers:
+- **[Turncoat](https://github.com/SiddhantSadangi/turncoat)** · Two language models argue both sides of a debate, with responses from OpenRouter and voices from ElevenLabs.
+- **[Deepgram API Playground](https://github.com/SiddhantSadangi/st_deepgram_playground)** · Compare transcription models and speaker detection on live or recorded audio.
+- **[GPT-2 Token Similarity](https://github.com/SiddhantSadangi/gpt2-token-similarity)** · Explore how token similarity changes across model layers in my Python adaptation of a React visualiser.
 
-- [**st_login_form**](https://github.com/SiddhantSadangi/st_login_form): One-line authentication UI for Streamlit apps. <a href="https://pepy.tech/project/st-login-form"><img src="https://static.pepy.tech/personalized-badge/st-login-form?period=total&units=international_system&left_text=Downloads&left_color=Gray"></a> <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/SiddhantSadangi/st_login_form?style=flat">  
-- [**st_supabase_connection**](https://github.com/SiddhantSadangi/st_supabase_connection): Simple connector for Supabase database, storage, and auth in Streamlit.  <a href="https://pepy.tech/project/st-supabase-connection"><img src="https://static.pepy.tech/personalized-badge/st-supabase-connection?period=total&units=international_system&left_text=Downloads&left_color=Gray"></a> <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/SiddhantSadangi/st_supabase_connection?style=flat">  
-- [**PDF WorkDesk**](https://github.com/SiddhantSadangi/pdf-workdesk): A Streamlit-powered PDF editor.  <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/SiddhantSadangi/pdf-workdesk?style=flat">
-- [**Deepgram API Playground**](https://github.com/SiddhantSadangi/st_deepgram_playground): Playground for speech-to-text experiments with Deepgram API. <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/SiddhantSadangi/st_deepgram_playground?style=flat">
-- [**Image WorkDesk**](https://github.com/SiddhantSadangi/ImageWorkdesk): An image editor built with Streamlit.  <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/SiddhantSadangi/ImageWorkdesk?style=flat">
+More projects · [PDF WorkDesk](https://github.com/SiddhantSadangi/pdf-workdesk) · [Streamlit Community Cloud](https://share.streamlit.io/user/siddhantsadangi)
 
-👉 You can find all my apps live on [**Streamlit Cloud**](https://share.streamlit.io/user/siddhantsadangi).
+## Writing and community
 
----
+<a href="https://orangeava.com/products/building-data-apps-with-streamlit"><img align="right" width="112" alt="Cover of Building Data Apps with Streamlit" src="https://github.com/user-attachments/assets/dbd9b0c2-07f7-4e74-8750-f96ca266aa32"></a>
 
-### 📚 What I Care About
-- Making **developers succeed with their tooling**.  
-- **Fast content velocity**: shipping tutorials, code snippets, and demos while features are still in PR.  
-- Creating **communities where developers learn from each other**.  
-- Building **examples that save other devs time**.  
+I wrote [*Building Data Apps with Streamlit*](https://orangeava.com/products/building-data-apps-with-streamlit) for Python developers who want to turn notebooks and models into interactive apps. [Browse the companion code](https://github.com/ava-orange-education/Building-Data-Apps-with-Streamlit).
 
----
+I’m a [Streamlit Creator](https://streamlit.io/creators) and community moderator. I won the [2026 Snowflake Community Award for Open Source Impact in EMEA](https://www.snowflake.com/en/community-awards/).
 
-### 🌍 Connect With Me
-<div align="center">
+<br clear="right">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/siddhantsadangi)  [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=X&logoColor=white)](https://x.com/SiddhantSadangi)  [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:siddhant.sadangi@gmail.com)  [![YouTube](https://img.shields.io/badge/YouTube-EA4335?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/playlist?list=PLzpzdz-hobreBTmZwnn3orHOgUQDuDiIt)  
+<a href="https://www.snowflake.com/en/community-awards/"><img width="600" alt="2026 Snowflake Community Awards, Open Source Impact winner, EMEA" src="https://github.com/user-attachments/assets/46d98e64-1dfc-4274-b8e9-b4df3b3a68c6"></a>
 
-</div>
-
----
-
-<p align="center">
-  <img alt="GitHub Org's stars" src="https://img.shields.io/github/stars/SiddhantSadangi?style=for-the-badge">
-  <img src="https://komarev.com/ghpvc/?username=siddhantsadangi&label=Profile%20views&style=for-the-badge" alt="SiddhantSadangi"/>
-</p>
-
----
-
-<p align="center">
-  <a href="https://www.buymeacoffee.com/siddhantsadangi" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;"></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/siddhantsadangi/) · [X](https://x.com/SiddhantSadangi) · [YouTube](https://www.youtube.com/playlist?list=PLzpzdz-hobreBTmZwnn3orHOgUQDuDiIt) · [Email](mailto:siddhant.sadangi@gmail.com)
